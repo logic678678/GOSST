@@ -4,6 +4,7 @@
 
 ![GOSST — Beyond the Interface. The Eye on a parchment grid.](./artwork/eye-banner-en.png)
 
+Official website https://gosst.racingwombat5.chatgpt.site/#main
 ## About GOSST
 
 GOSST is more than a launcher or a desktop customization tool. It is a reimagining of how we interact with our devices, transforming everyday interfaces into a cohesive, expressive and immersive digital environment.
