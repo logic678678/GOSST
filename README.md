@@ -1,5 +1,5 @@
 ﻿# GOSST — Beyond the Interface
-
+![GOSST — Beyond the Interface](./artwork/eye-banner-en.png)
 **A fully immersive digital experience for Android and Windows.**
 
 ## About GOSST
